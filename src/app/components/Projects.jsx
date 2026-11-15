@@ -14,12 +14,12 @@ export default function Projects() {
       color: 'from-cyan-400 to-blue-500'
     },
     {
-      title: 'Subhadra Yojna Clone App',
-      description: 'A clone of the Odisha Government’s women empowerment initiative, developed with a Mobile-First Approach for accessibility and usability. Focused on creating an engaging and responsive interface inspired by the original platform.',
-      image: '/subhadra-yojna-clone.png',
-      technologies: ['React.js', 'Bootstrap'],
-      github: 'https://github.com/Jagannath-Pradhan/subhadra-yojna-clone',
-      live: '#',
+      title: 'Halo One - 3D Product Showcase',
+      description: 'An immersive 3D headphone showcase built with Next.js, React Three Fiber and Framer Motion. Features a primitive-built model that loads instantly, smooth animations, and a waitlist signup powered by a Zod-validated API route.',
+      image: '/halo-one.webp',
+      technologies: ['Next.js', 'React Three Fiber', 'Framer Motion'],
+      github: 'https://github.com/Jagannath-Pradhan/halo-one',
+      live: 'https://halo-one-umber.vercel.app/',
       color: 'from-blue-500 to-purple-500'
     },
     {
@@ -63,9 +63,9 @@ export default function Projects() {
                   <a href={project.github} className="p-3 bg-slate-800 rounded-full hover:bg-gradient-to-r hover:from-cyan-400 hover:to-blue-500 transition-all duration-300 hover:scale-110" target="_blank">
                     <FiGithub size={24} className="text-white" />
                   </a>
-                  {/* <a href={project.live} className="p-3 bg-slate-800 rounded-full hover:bg-gradient-to-r hover:from-cyan-400 hover:to-blue-500 transition-all duration-300 hover:scale-110">
+                  <a href={project.live} target="_blank" className="p-3 bg-slate-800 rounded-full hover:bg-gradient-to-r hover:from-cyan-400 hover:to-blue-500 transition-all duration-300 hover:scale-110">
                     <FiExternalLink size={24} className="text-white" />
-                  </a> */}
+                  </a>
                 </div>
               </div>
 

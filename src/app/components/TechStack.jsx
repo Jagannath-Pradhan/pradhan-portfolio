@@ -23,7 +23,8 @@ export default function TechStack() {
       color: 'from-blue-500 to-purple-500',
       skills: [
         { name: 'Node.js', level: 80 },
-        { name: 'Express.js', level: 80 }
+        { name: 'Express.js', level: 80 },
+        { name: 'REST APIs', level: 75 }
       ]
     },
     {
@@ -36,13 +37,14 @@ export default function TechStack() {
       ]
     },
     {
-      title: 'Tools & Others',
+      title: 'Tools & Platforms',
       icon: FaCode,
       color: 'from-pink-500 to-red-500',
       skills: [
-        { name: 'Git', level: 80 },
+        { name: 'Git & GitHub', level: 80 },
         { name: 'VS Code', level: 95 },
-        { name: 'Postman', level: 90 }
+        { name: 'Postman', level: 90 },
+        { name: 'Photopea', level: 60 }
       ]
     },
     {
@@ -110,7 +112,7 @@ export default function TechStack() {
         <div className="mt-16 text-center">
           <h3 className="text-2xl font-bold text-white mb-6">Also Familiar With</h3>
           <div className="flex flex-wrap justify-center gap-3">
-            {['Framer Motion', 'Redux', 'Material-UI', 'Vercel', 'Figma'].map((tech) => (
+            {['Framer Motion', 'Redux', 'Material-UI', 'Vercel', 'Figma (Basics)'].map((tech) => (
               <span key={tech} className="px-4 py-2 bg-slate-800 text-cyan-400 rounded-full text-sm font-medium hover:bg-gradient-to-r hover:from-cyan-500 hover:to-blue-600 hover:text-white transition-all duration-300 cursor-default hover:scale-110">
                 {tech}
               </span>

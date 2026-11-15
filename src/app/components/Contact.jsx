@@ -67,7 +67,7 @@ export default function Contact() {
     {
       icon: LuMapPin,
       title: 'Location',
-      value: 'Angul, Odisha, India',
+      value: 'Bhubaneswar, Odisha, India',
       link: '/',
       color: 'from-purple-500 to-pink-500'
     }

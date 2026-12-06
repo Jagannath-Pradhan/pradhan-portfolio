@@ -12,7 +12,7 @@ export default function TechStack() {
       color: 'from-cyan-400 to-blue-500',
       skills: [
         { name: 'Next.js', level: 60 },
-        { name: 'React.js', level: 70 },
+        { name: 'React', level: 70 },
         { name: 'Tailwind CSS', level: 80 },
         { name: 'JavaScript', level: 80 }
       ]

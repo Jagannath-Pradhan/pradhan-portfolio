@@ -8,9 +8,9 @@ export default function Projects() {
       title: 'Food Delivery App',
       description: 'A feature-rich food delivery web app offering seamless browsing, ordering, and checkout experiences. Built with modern technologies to ensure fast performance, responsive design, and a user-friendly interface.',
       image: '/dash-dine.png',
-      technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
+      technologies: ['Next.js', 'Tailwind CSS', 'MongoDB'],
       github: 'https://github.com/Jagannath-Pradhan/dash-dine',
-      live: '#',
+      live: 'https://dash-dine-red.vercel.app/',
       color: 'from-cyan-400 to-blue-500'
     },
     {
@@ -23,12 +23,13 @@ export default function Projects() {
       color: 'from-blue-500 to-purple-500'
     },
     {
-      title: 'Naval S/W Clone App',
-      description: 'A fully responsive single-page clone project built using HTML, CSS, Bootstrap, and AOS for smooth scrolling animations. Carefully designed to deliver a modern, sleek UI and highly optimized user experience across all devices.',
+      title: 'Kopjes Safaris',
+      // description: 'Kopjes Safaris is a premium African safari and travel website showcasing unforgettable wildlife adventures across eight African countries: Kenya, Tanzania, Uganda, Rwanda, Zimbabwe, Zambia, Botswana, and Namibia. Built with Next.js and Tailwind CSS, the project features a modern, responsive design focused on exploring destinations, discovering safari experiences, and planning extraordinary African journeys.',
+      description: 'An immersive African safari and travel experience showcasing unforgettable wildlife adventures across eight countries. Features breathtaking destinations, diverse safari experiences, and inspiring journeys through Africa\'s most iconic wilderness landscapes.',
       image: '/naval-sw-clone.png',
-      technologies: ['HTML', 'CSS', 'AOS', 'Bootstrap'],
-      github: 'https://github.com/Jagannath-Pradhan/naval-software-clone',
-      live: '#',
+      technologies: ['Next.js', 'Tailwind CSS', 'JavaScript'],
+      github: 'https://github.com/Jagannath-Pradhan/kopjes-safaris',
+      live: 'https://kopjes-safaris.vercel.app/',
       color: 'from-purple-500 to-pink-500'
     }
   ];

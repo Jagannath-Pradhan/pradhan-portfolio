@@ -9,7 +9,7 @@
 //       company: 'Manorama Web Solutions Pvt Ltd, Bhubaneswar, India',
 //       period: 'Jan 2026 - Present',
 //       description: 'Independently developed a Timesheet Manager web application using Next.js and Tailwind CSS. Handled the entire project lifecycle from design to deployment, ensuring responsive UI, efficient data handling, and smooth user experience.',
-//       technologies: ['Next.js', 'React.js', 'Node.js', 'Tailwind CSS', 'MongoDB'],
+//       technologies: ['Next.js', 'React', 'Node.js', 'Tailwind CSS', 'MongoDB'],
 //       color: 'from-cyan-400 to-blue-500'
 //     },
 //     {
@@ -17,7 +17,7 @@
 //       company: 'Sash Info Services Pvt Ltd, Bangalore, India',
 //       period: 'May 2025 - Oct 2025',
 //       description: 'Independently developed a Timesheet Manager web application using Next.js and Tailwind CSS. Handled the entire project lifecycle from design to deployment, ensuring responsive UI, efficient data handling, and smooth user experience.',
-//       technologies: ['Next.js', 'React.js', 'Node.js', 'Tailwind CSS', 'MongoDB'],
+//       technologies: ['Next.js', 'React', 'Node.js', 'Tailwind CSS', 'MongoDB'],
 //       color: 'from-cyan-400 to-blue-500'
 //     },
 //     {
@@ -25,7 +25,7 @@
 //       company: 'Naval Software Solutions, Bhubaneswar, Odisha, India',
 //       period: 'Feb 2025 - May 2025',
 //       description: 'Worked as a Backend Engineer on a major Hospital Management System project, building RESTful APIs using Node.js and Express.js. Also contributed multiple responsive web projects, collaborating on live client applications to enhance functionality and user experience.',
-//       technologies: ['React.js', 'Node.js', 'Express.js', 'Bootstrap', 'MongoDB'],
+//       technologies: ['React', 'Node.js', 'Express.js', 'Bootstrap', 'MongoDB'],
 //       color: 'from-blue-500 to-purple-500'
 //     }
 //   ];
@@ -108,7 +108,7 @@ export default function Experience() {
       company: 'Manorama Web Solutions Pvt Ltd, Bhubaneswar, India',
       period: 'Jan 2026 - Present',
       description: 'Currently working as a Full Stack Web Developer, building and maintaining web applications end to end. I design responsive interfaces with Next.js and Tailwind CSS, develop backend APIs and database models with Node.js and MongoDB, and take features from planning through deployment.',
-      technologies: ['Next.js', 'React.js', 'Node.js', 'Tailwind CSS', 'MongoDB'],
+      technologies: ['Next.js', 'React', 'Node.js', 'Tailwind CSS', 'MongoDB'],
       color: 'from-cyan-400 to-blue-500',
       hoverOverlay: 'from-cyan-500/15 to-blue-500/15',
       hoverBorder: 'hover:border-cyan-400/60',
@@ -119,7 +119,7 @@ export default function Experience() {
       company: 'Sash Info Services Pvt Ltd, Bangalore, India',
       period: 'May 2025 - Oct 2025',
       description: 'Independently developed a Timesheet Manager web application using Next.js and Tailwind CSS. Handled the entire project lifecycle from design to deployment, ensuring responsive UI, efficient data handling, and smooth user experience.',
-      technologies: ['Next.js', 'React.js', 'Node.js', 'Tailwind CSS', 'MongoDB'],
+      technologies: ['Next.js', 'React', 'Tailwind CSS', 'MongoDB'],
       color: 'from-cyan-400 to-blue-500',
       hoverOverlay: 'from-blue-500/15 to-indigo-500/15',
       hoverBorder: 'hover:border-blue-400/60',
@@ -130,7 +130,7 @@ export default function Experience() {
       company: 'Naval Software Solutions, Bhubaneswar, Odisha, India',
       period: 'Feb 2025 - May 2025',
       description: 'Worked as a Backend Engineer on a major Hospital Management System project, building RESTful APIs using Node.js and Express.js. Also contributed multiple responsive web projects, collaborating on live client applications to enhance functionality and user experience.',
-      technologies: ['React.js', 'Node.js', 'Express.js', 'Bootstrap', 'MongoDB'],
+      technologies: ['React', 'Node.js', 'Express.js', 'Bootstrap', 'MongoDB'],
       color: 'from-blue-500 to-purple-500',
       hoverOverlay: 'from-blue-500/15 to-purple-500/15',
       hoverBorder: 'hover:border-purple-400/60',

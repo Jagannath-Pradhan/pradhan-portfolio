@@ -126,7 +126,7 @@ export default function About() {
 
             {/* Skills Quick View */}
             <div className="pt-4 flex flex-wrap gap-3">
-              {["Next.js", "React.js", "Node.js", "Tailwind CSS", "MongoDB"].map(
+              {["Next.js", "React", "Node.js", "Tailwind CSS", "MongoDB"].map(
                 (skill) => (
                   <span
                     key={skill}

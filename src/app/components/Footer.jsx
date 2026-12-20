@@ -16,7 +16,7 @@ export default function Footer() {
     { icon: FiGithub, link: 'https://github.com/jagannath-pradhan', color: 'hover:text-cyan-400' },
     { icon: FiLinkedin, link: 'https://www.linkedin.com/in/jagannath-pradhan', color: 'hover:text-blue-500' },
     { icon: FaXTwitter, link: 'https://x.com/MrPradhan_8', color: 'hover:text-sky-400' },
-    { icon: FaInstagram, link: 'https://www.instagram.com/noob__2__pro/', color: 'hover:text-pink-500' },
+    { icon: FaInstagram, link: 'https://www.instagram.com/mr_pro_dhan/', color: 'hover:text-pink-500' },
     { icon: FiFacebook, link: 'https://www.facebook.com/jagannath.pradhan.31', color: 'hover:text-pink-500' }
   ];
 

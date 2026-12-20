@@ -7,7 +7,7 @@ export default function Projects() {
     {
       title: 'Food Delivery App',
       description: 'A feature-rich food delivery web app offering seamless browsing, ordering, and checkout experiences. Built with modern technologies to ensure fast performance, responsive design, and a user-friendly interface.',
-      image: '/dash-dine.png',
+      image: '/project-1.webp',
       technologies: ['Next.js', 'Tailwind CSS', 'MongoDB'],
       github: 'https://github.com/Jagannath-Pradhan/dash-dine',
       live: 'https://dash-dine-red.vercel.app/',
@@ -16,7 +16,7 @@ export default function Projects() {
     {
       title: 'Halo One - 3D Product Showcase',
       description: 'An immersive 3D headphone showcase built with Next.js, React Three Fiber and Framer Motion. Features a primitive-built model that loads instantly, smooth animations, and a waitlist signup powered by a Zod-validated API route.',
-      image: '/halo-one.webp',
+      image: '/project-2.webp',
       technologies: ['Next.js', 'React Three Fiber', 'Framer Motion'],
       github: 'https://github.com/Jagannath-Pradhan/halo-one',
       live: 'https://halo-one-umber.vercel.app/',
@@ -26,7 +26,7 @@ export default function Projects() {
       title: 'Kopjes Safaris',
       // description: 'Kopjes Safaris is a premium African safari and travel website showcasing unforgettable wildlife adventures across eight African countries: Kenya, Tanzania, Uganda, Rwanda, Zimbabwe, Zambia, Botswana, and Namibia. Built with Next.js and Tailwind CSS, the project features a modern, responsive design focused on exploring destinations, discovering safari experiences, and planning extraordinary African journeys.',
       description: 'An immersive African safari and travel experience showcasing unforgettable wildlife adventures across eight countries. Features breathtaking destinations, diverse safari experiences, and inspiring journeys through Africa\'s most iconic wilderness landscapes.',
-      image: '/naval-sw-clone.png',
+      image: '/project-3.webp',
       technologies: ['Next.js', 'Tailwind CSS', 'JavaScript'],
       github: 'https://github.com/Jagannath-Pradhan/kopjes-safaris',
       live: 'https://kopjes-safaris.vercel.app/',

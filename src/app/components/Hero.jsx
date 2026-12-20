@@ -66,7 +66,7 @@ export default function Hero() {
               </h1>
               <div className="h-12 sm:h-16">
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-                  {text}
+                  {text}{" "}
                   <span className="animate-pulse">|</span>
                 </h3>
               </div>
